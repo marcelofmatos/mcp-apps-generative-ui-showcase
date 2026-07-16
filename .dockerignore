@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+.next
+mcp-server/node_modules
+mcp-server/dist
+mcp-server/apps/dist
+.env
+.env.local
+*.log
+.DS_Store
+README.md
